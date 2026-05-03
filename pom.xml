@@ -10,4 +10,5 @@
 
     <packaging>pom</packaging>
     <!-- This is the parent pom for the multi-module project. It doesn't contain any dependencies or build configuration. -->
+         <!-- added one more comment -->
 </project>
